@@ -1,0 +1,1 @@
+ALTER TABLE "users" RENAME COLUMN "50" TO "name";
